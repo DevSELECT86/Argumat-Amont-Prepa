@@ -1,5 +1,7 @@
 # Argumat Amont Prépa v1.3
 
+![Capture d'écran de l'application](<Capture d'écran 2026-11-29 221547.png>)
+
 Application Windows Forms (.NET Framework 4.7.2) pour préparer et dispatcher automatiquement des fichiers **PDF** et **DXF** vers la bibliothèque STECO à partir d’une nomenclature Excel.
 
 ## Fonctionnalités
